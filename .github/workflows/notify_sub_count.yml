@@ -1,6 +1,7 @@
 name: Subscriber Notification
 
 on:
+  workflow_dispatch: 
   schedule:
     - cron: '*/5 * * * *'  
 
