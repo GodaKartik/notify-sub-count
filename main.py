@@ -21,7 +21,7 @@ def get_sub_count():
 
     requests.post(url, data={
         "chat_id": CHAT_ID,
-        "text": f"Miles on Maroon - {subs}"
+        "text": f"You have {subs} subscribers"
     }, timeout=30)
 
 
