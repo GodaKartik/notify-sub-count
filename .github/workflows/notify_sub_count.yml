@@ -3,7 +3,7 @@ name: Subscriber Notification
 on:
   workflow_dispatch: 
   schedule:
-    - cron: '*/5 * * * *'  
+    - cron: '0-59/5 * * * *'  
 
 jobs:
   update-subscribers:
