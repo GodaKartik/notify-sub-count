@@ -1,4 +1,4 @@
-name: Miles on Maroon Subscriber Tracker
+name: Subscriber Notification
 
 on:
   workflow_dispatch:
@@ -19,7 +19,7 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Run subscriber tracker
+      - name: send subscriber notification
         run: python main.py
         env:
           TOKEN_TG_BOT: ${{ secrets.TOKEN_TG_BOT }}
