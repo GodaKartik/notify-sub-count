@@ -1,0 +1,27 @@
+name: Miles on Maroon Subscriber Tracker
+
+on:
+  workflow_dispatch:
+
+jobs:
+  update-subscribers:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run subscriber tracker
+        run: python main.py
+        env:
+          TOKEN_TG_BOT: ${{ secrets.TOKEN_TG_BOT }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          CHANNEL_URL: ${{ secrets.CHANNEL_URL }}
